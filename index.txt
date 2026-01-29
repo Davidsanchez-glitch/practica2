@@ -1,0 +1,7 @@
+Esta es una practica
+
+para aprender
+
+a crear un
+
+repositorio en git
